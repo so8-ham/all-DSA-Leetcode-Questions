@@ -404,6 +404,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0501-find-mode-in-binary-search-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0965-univalued-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -414,6 +415,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0463-island-perimeter](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -428,6 +430,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0501-find-mode-in-binary-search-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0965-univalued-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -440,6 +443,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0501-find-mode-in-binary-search-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
+| [0965-univalued-binary-tree](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
