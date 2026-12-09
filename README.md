@@ -214,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3019-number-of-changing-keys/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3856-trim-trailing-vowels](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3856-trim-trailing-vowels/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
@@ -410,6 +411,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Heap (Priority Queue)
