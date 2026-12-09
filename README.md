@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2057-smallest-index-with-equal-value](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2303-calculate-amount-paid-in-taxes/) | Easy |
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
@@ -292,6 +293,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0977-squares-of-a-sorted-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1332-remove-palindromic-subsequences](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [3814-maximum-capacity-within-budget](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3814-maximum-capacity-within-budget/) | Medium |
