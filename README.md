@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2185-counting-words-with-a-given-prefix](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2303-calculate-amount-paid-in-taxes/) | Easy |
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2460-apply-operations-to-an-array/) | Easy |
@@ -120,6 +121,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1399-count-largest-group](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1399-count-largest-group/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 ## Binary Search
@@ -307,6 +309,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2303-calculate-amount-paid-in-taxes/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
