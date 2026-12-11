@@ -183,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3411-maximum-subarray-with-equal-products](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3492-maximum-containers-on-a-ship](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3492-maximum-containers-on-a-ship/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -218,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3856-trim-trailing-vowels](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3856-trim-trailing-vowels/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
@@ -248,6 +250,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0693-binary-number-with-alternating-bits](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -298,6 +301,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2460-apply-operations-to-an-array/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3814-maximum-capacity-within-budget](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3814-maximum-capacity-within-budget/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Simulation
