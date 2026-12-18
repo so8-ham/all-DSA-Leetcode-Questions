@@ -1,20 +1,16 @@
 class Solution {
 public:
     int residuePrefixes(string s) {
-        int count = 0;
-        int n = s.size();
-        string pref = "";
+       unordered_set<char>st;
+       int count = 0;
+       int n=s.size();
+       for(int i=0;i<n;i++){
+        st.insert(s[i]);
 
-        for (int i = 0; i < n; i++) {
-            if (pref.find(s[i]) == string::npos) {
-                pref += s[i];
-            }
-
-            if (pref.size() == (i + 1) % 3) {
-                count++;
-            }
+        if(st.size()==(i+1)%3){
+            count++;
         }
-
-        return count;
+       }
+       return count;
     }
 };
