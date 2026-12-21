@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
+| [2644-find-the-maximum-divisibility-score](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2644-find-the-maximum-divisibility-score/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [2974-minimum-number-game](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2974-minimum-number-game/) | Easy |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
