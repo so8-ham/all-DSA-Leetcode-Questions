@@ -27,7 +27,6 @@ public:
             }
         }
 
-        // If we filled at least 3 distinct slots, return third. Otherwise, return first.
         return (count >= 3) ? third : first;
     }
 };
