@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 | [2644-find-the-maximum-divisibility-score](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2644-find-the-maximum-divisibility-score/) | Easy |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [2974-minimum-number-game](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2974-minimum-number-game/) | Easy |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
@@ -579,6 +580,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
