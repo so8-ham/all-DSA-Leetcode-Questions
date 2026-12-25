@@ -95,6 +95,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3814-maximum-capacity-within-budget](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3814-maximum-capacity-within-budget/) | Medium |
 | [3861-minimum-capacity-box](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3861-minimum-capacity-box/) | Easy |
@@ -132,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3803-count-residue-prefixes](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3803-count-residue-prefixes/) | Easy |
 ## Binary Search
