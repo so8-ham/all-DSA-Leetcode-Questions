@@ -235,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
@@ -344,6 +345,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0495-teemo-attacking](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0495-teemo-attacking/) | Easy |
 | [0867-transpose-matrix](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0867-transpose-matrix/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+| [2138-divide-a-string-into-groups-of-size-k](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
