@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2057-smallest-index-with-equal-value](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -133,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1796-second-largest-digit-in-a-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2418-sort-the-people](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2418-sort-the-people/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
@@ -234,6 +236,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1957-delete-characters-to-make-fancy-string](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -369,6 +372,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1399-count-largest-group](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1399-count-largest-group/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Matrix
