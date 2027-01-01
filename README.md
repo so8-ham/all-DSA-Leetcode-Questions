@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0414-third-maximum-number](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0455-assign-cookies](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0455-assign-cookies/) | Easy |
+| [0456-132-pattern](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0456-132-pattern/) | Medium |
 | [0463-island-perimeter](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0495-teemo-attacking](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0495-teemo-attacking/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0350-intersection-of-two-arrays-ii](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
+| [0456-132-pattern](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0456-132-pattern/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0704-binary-search/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
@@ -275,6 +277,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0456-132-pattern](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0456-132-pattern/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bit Manipulation
@@ -615,6 +618,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0456-132-pattern](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0456-132-pattern/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Graph Theory
@@ -625,4 +629,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1093-statistics-from-a-large-sample](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/1093-statistics-from-a-large-sample/) | Medium |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0456-132-pattern](https://github.com/so8-ham/all-DSA-Leetcode-Questions/tree/main/0456-132-pattern/) | Medium |
 <!---LeetCode Topics End-->
